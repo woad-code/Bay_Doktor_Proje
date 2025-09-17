@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #5213;
+            display: flex;
+            justify-content: center;
+            align-self: center;
+        }
+        .skeleton{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 50rem;
+            height: 50vh;
+            background-color: #333;
+        }
+        .head{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 15rem;
+            height: 15rem;
+            background-color: white;
+            border: 2px solid red;
+            border-radius: 50%;
+        }
+        .eyes{
+            display: flex;
+            justify-content: space-around;
+        }
+        .eye{
+            width: 1.5rem;
+            height: 1.5rem;
+            background-color: red;
+            border-radius: 100%;
+        }
+        .nose{
+            width: 1.5rem;
+            height: 1.5rem;
+            background-color: rgba(17, 189, 17, 0.5);
+            border-radius: 100% 50% 0 50%;
+        }
+        .lips{
+            width: 2.5rem;
+            height: 2.5rem;
+            background-color: red;
+            border-radius: 100% 0% 50% 0;
+        }
+        .otherorgan{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="skeleton">
+        <div class="head">
+            <div class="eyes">
+                <div class="eye left-eyes"></div>
+                <div class="eye right-eyes"></div>
+            </div>
+            <div class="otherorgan">
+                <div class="nose"></div>
+                <div class="lips"></div>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
