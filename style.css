@@ -1,0 +1,157 @@
+@import url(util.css);
+/*navbar*/
+*{
+    text-decoration: none;
+    color: var(--beige);
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 20px;
+    font-family: "Gill Sans", sans-serif;
+}
+body{
+    background-color: var(--beige);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+nav{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+}
+li{
+    padding: 1rem;
+}
+.item{
+    background-color: var(--ash-gray);
+    transition: all 1s ease-in-out;
+    border-radius: 3rem;
+}
+.item:hover{
+    background-color: inherit;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+@media (max-width:764px) {
+    nav{
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        font-size: 1.5rem;
+    }
+}
+/*navbar*/
+/*skeleton*/
+.skeleton{
+    display: flex;
+    justify-content: center;
+    width: 25%;
+    height: 75vh;
+    background-color: var(--midnight-green);
+}
+.head{
+    display: flex;
+    justify-content: center;
+    width: 125px;
+    height: 125px;
+    background-color: var(--ash-gray);
+    border-radius: 100%;
+}
+.eyes{
+    position: absolute;
+    top: 80px;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.eye{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: brown;
+    border-radius: 100%;
+}
+.retina{
+    width: .75rem;
+    height: .75rem;
+    background-color: cadetblue;
+    border-radius: 100%;
+}
+
+.other-organ-of-face{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: .5rem;
+}
+.nose{
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 100%;
+    background-color: var(--beige);
+    border-radius: 0% 0% 25% 25%;
+}
+.lip{
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50% 100%;
+    background-color: var(--beige);
+}
+.body{
+    position: absolute;
+    top: 9.4rem;
+    display: flex;
+    flex-direction: column;
+    width: 10rem;
+    height: 10rem;
+    border: 2px solid black;
+    border-radius: 1.5rem;
+    background-color: var(--ash-gray);
+}
+.legs{
+    position: absolute;
+    top: 17.5rem;
+    transform: rotate(90deg);
+}
+.leg{
+    width: 10rem;
+    height: 2.5rem;
+    margin: 2.5rem;
+    background-color: var(--ash-gray);
+    border:2px solid black;
+    border-radius: 5rem;
+}
+.arms{
+    position: absolute;
+    top: 8rem;
+    transform: rotate(90deg);
+}
+.arm{
+    width: 10rem;
+    height: 2.5rem;
+    margin: 2.5rem;
+    border:2px solid black;
+    border-radius: 5rem;
+    background-color: var(--ash-gray);
+}
+/*skeleton*/
+/*footer*/
+
+footer{
+    text-align: center;
+    width: 100%;
+    height: 15rem;
+    background-color: var(--midnight-green);
+}
+
+/*footer*/
